@@ -25,7 +25,7 @@
 				<!-- MSCellFormattingType="content" -->
 				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0">
 					<tr>
-						<td width="100%" height="100%" valign="top"><!-- #BeginEditable "Page" -->
+						<td width="100%" height="100%" valign="top" style="border-bottom-style: solid; border-bottom-width: 1px"><!-- #BeginEditable "Page" -->
 						ItsAvrilNotAveral<!-- #EndEditable --></td>
 					</tr>
 				</table>
@@ -66,11 +66,7 @@
 				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0">
 					<tr>
 						<td width="100%" height="100%" valign="top"><!-- #BeginEditable "About%20Me" -->
-						<img border="0" src="maxresdefault.jpg" width="220" height="221"><p>
-						<!--webbot bot="HitCounter" i-image="4" I-ResetValue="0" I-Digits="0" U-Custom startspan --><img src="_vti_bin/fpcount.exe/C:/Users/Adison/Documents/My%20Web%20Sites/mysite/?Page=new_page_1.dwt|Image=4" alt="Hit Counter"><!--webbot bot="HitCounter" i-checksum="40173" endspan --></p>
-						<!--webbot bot="Usage" S-UsageList="Users" TAG="BODY" S-Caption="Top 10 Visiting Users" S-DisplayLastUpdated="0" S-Style="number" startspan --><table><caption><font size="+1">Top 10 Visiting Users</font></caption><tr><td><center>This component requires SharePoint or FrontPage Server Extensions, version 2002 or greater.</center></tr></td></table><!--webbot bot="Usage" i-checksum="53326" endspan -->
-						<p>&nbsp;</p>
-						<p>&nbsp;<!-- #EndEditable --></td>
+						<img border="0" src="maxresdefault.jpg" width="220" height="221"><!-- #EndEditable --></td>
 					</tr>
 				</table>
 				</td>
