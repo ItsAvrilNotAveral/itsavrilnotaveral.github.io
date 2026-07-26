@@ -13,7 +13,7 @@
 
 <body>
 
-<table border="0" cellpadding="0" cellspacing="0" width="1540" height="1032">
+<table border="0" cellpadding="0" cellspacing="0" width="1540" height="1402">
 	<!-- MSTableType="layout" -->
 	<tr>
 		<td valign="top" colspan="2">
@@ -23,10 +23,10 @@
 			<tr>
 				<td height="100%" width="100%">
 				<!-- MSCellFormattingType="content" -->
-				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0" style="border-width: 0px">
+				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0" style="border-left-width:0px; border-right-width:0px; border-top-width:0px">
 					<tr>
-						<td width="100%" height="100%" valign="top" style="border-style: none; border-width: medium"><!-- #BeginEditable "Page" -->
-						ItsAvrilNotAveral<!-- #EndEditable --></td>
+						<td width="100%" height="100%" valign="top" style="border-left-style:none; border-left-width:medium; border-right-style:none; border-right-width:medium; border-top-style:none; border-top-width:medium; border-bottom-style:solid; border-bottom-width:1px"><!-- #BeginEditable "Page" -->
+						<b>ItsAvrilNotAveral</b><!-- #EndEditable --></td>
 					</tr>
 				</table>
 				</td>
@@ -36,7 +36,7 @@
 		<td height="38">&nbsp;</td>
 	</tr>
 	<tr>
-		<td valign="top" colspan="2" height="41">
+		<td valign="top" colspan="2">
 		<!-- MSCellType="ContentHead2" -->
 		<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%">
 			<!-- MSCellFormattingTableID="2" -->
@@ -46,7 +46,7 @@
 				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0" style="border-width: 0px">
 					<tr>
 						<td width="100%" height="100%" valign="top" style="border-style: none; border-width: medium"><!-- #BeginEditable "Links" -->
-						<!--webbot bot="Navigation" S-Orientation="horizontal" S-Rendering="graphics" S-Theme="concrete" S-Type="top" B-Include-Home="TRUE" B-Include-Up="FALSE" startspan --><!--webbot bot="Navigation" i-checksum="0" endspan --><!-- #EndEditable --></td>
+						<!--webbot bot="Navigation" S-Orientation="horizontal" S-Rendering="html" S-Type="top" B-Include-Home="TRUE" B-Include-Up="FALSE" S-Btn-Nml="&lt;A HREF=&quot;#URL#&quot; TARGET=&quot;#TARGET#&quot; STYLE=&quot;{text-decoration: none;}&quot;&gt;#LABEL#&lt;/A&gt;" S-Btn-Sel="#LABEL#" S-Btn-Sep="&amp;nbsp;|&amp;nbsp;" S-Bar="Bars" startspan --><!--webbot bot="Navigation" i-checksum="0" endspan --><!-- #EndEditable --></td>
 					</tr>
 				</table>
 				</td>
@@ -56,42 +56,65 @@
 		<td height="41">&nbsp;</td>
 	</tr>
 	<tr>
-		<td valign="top" rowspan="2">
+		<td valign="top" height="511">
 		<!-- MSCellType="NavBody" -->
 		<table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%">
 			<!-- MSCellFormattingTableID="3" -->
 			<tr>
 				<td height="100%" width="100%">
 				<!-- MSCellFormattingType="content" -->
-				<table border="0" width="100%" height="100%" cellpadding="10" cellspacing="0">
+				<table border="0" width="100%" height="511" cellpadding="10" cellspacing="0">
 					<!-- MSTableType="layout" -->
 					<tr>
-						<td width="100%" height="100%" valign="top"><!-- #BeginEditable "About%20Me" -->
-						<img border="0" src="maxresdefault.jpg" width="220" height="221"><!-- #EndEditable --></td>
+						<td width="100%" height="511" valign="top"><!-- #BeginEditable "About%20Me" -->
+						<img border="0" src="images/maxresdefault.jpg" width="220" height="221"><p>
+						<b>ItsAvrilNotAveral,<br>
+						AKA Simsiously</b><hr>
+							<p><b>Where to find me:</b></p>
+						<p>
+						<img border="0" src="images/Untitled.png" width="16" height="16" align="left"></p>
+						<p><a href="https://github.com/ItsAvrilNotAveral/">
+						Github</a><br>
+						<img border="0" src="images/logo16.png" width="16" height="16" align="left"><a href="https://x.com/SIMSIOUSLY">Twitter</a><br>
+						<img border="0" src="images/07dca80a102d4149e9736d4b162cff6f.png" width="16" height="16" align="left">Discord<br>
+						<img border="0" src="images/YouTube_favicon_(2012-2017).png" width="16" height="16" align="left"><a href="https://www.youtube.com/channel/UCliUctuMUV13ZjrNmssIpog">YouTube</a><br>
+						<img border="0" src="images/favicon.png" width="16" height="16" align="left"><a href="https://www.last.fm/user/Simsiously">Last.fm</a><br>
+						<img border="0" src="images/Untitled.png" width="16" height="16" align="left"><a href="https://soundcloud.com/simsiously/">Soundcloud</a></p>
+						<hr><!-- #EndEditable --></td>
 					</tr>
 				</table>
 				</td>
 			</tr>
 		</table>
 		</td>
-		<td valign="top">
+		<td valign="top" rowspan="3">
 		<table border="1" width="100%" id="table1" style="border-width: 0px">
 			<tr>
 				<td style="border-style: none; border-width: medium"><!-- #BeginEditable "content" -->&nbsp;<!-- #EndEditable --></td>
 			</tr>
 		</table>
-		<table border="1" width="100%" id="table2" style="border-width: 0px">
-			<tr>
-				<td style="border-style: none; border-width: medium"><!-- #BeginEditable "signature" -->
-				ItsAvrilNotAveral, last updated
-				<!--webbot bot="Timestamp" S-Type="EDITED" S-Format="%d/%m/%Y %I:%M:%S %p" startspan -->26/07/2026 08:43:11 PM<!--webbot bot="Timestamp" i-checksum="30088" endspan -->
-				<span class="KfQeJ">ACST</span><!-- #EndEditable --></td>
-			</tr>
-		</table>
 		</td>
-		<td height="881">&nbsp;</td>
+		<td height="511">&nbsp;</td>
 		</tr>
 	<tr>
+		<td valign="top"><!-- #BeginEditable "footer" -->
+		<table border="1" width="100%" id="table2" style="border-width: 0px" cellpadding="10">
+			<tr>
+				<td style="border-style: none; border-width: medium">
+				<font size="2">ItsAvrilNotAveral, last updated
+				<!--webbot bot="Timestamp" s-type="EDITED" s-format="%d/%m/%Y %I:%M:%S %p" startspan -->26/07/2026 10:50:13 PM<!--webbot bot="Timestamp" i-checksum="29656" endspan -->
+				</font><span class="KfQeJ"><font size="2">ACST</font></span></td>
+			</tr>
+		</table>
+		<p>&nbsp;<!-- #EndEditable --></td>
+		<td height="370">&nbsp;</td>
+		</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td height="370">&nbsp;</td>
+		</tr>
+	<tr>
+		<td>&nbsp;</td>
 		<td>&nbsp;</td>
 		<td valign="top" height="71">
 		<!-- MSCellType="ContentBody" -->
